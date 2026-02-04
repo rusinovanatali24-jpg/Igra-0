@@ -1,0 +1,31 @@
+const gameConfig = {
+    // Визуальные настройки [cite: 46, 47]
+    theme: "pirates", // pirates, space, jungle, etc.
+    customBackground: null, // [cite: 48]
+    pointStyle: { color: "#FFD700", shape: "circle" }, // [cite: 49]
+    
+    // Игровые настройки [cite: 50, 51, 52]
+    attemptsPerQuestion: 1, 
+    timerSeconds: 30, // 0 - выкл [cite: 52]
+    showCorrectAfterError: true, // [cite: 53]
+    useHints: true, // [cite: 54]
+    
+    // Награды [cite: 55, 56, 65]
+    pointsPerAnswer: 10,
+    finalReward: "chest", // chest, medal, cup, crystal, custom [cite: 66-70]
+    finalMessage: "Поздравляем! Сокровища ваши!", // [cite: 57, 71]
+
+    // Контент (Массив точек/вопросов) [cite: 10, 26, 31]
+    questions: [
+        {
+            id: 1,
+            type: "single", // [cite: 4]
+            text: "Сколько будет 2+2?", // [cite: 28]
+            image: null, // [cite: 29, 30]
+            options: ["3", "4", "5"], // [cite: 27]
+            correct: [1],
+            explanation: "Базовая арифметика." // [cite: 62]
+        },
+        // ... до 10 точек [cite: 26]
+    ]
+};
